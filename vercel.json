@@ -4,7 +4,29 @@
   "outputDirectory": ".",
   "framework": null,
   "redirects": [
-    { "source": "/sprint", "destination": "/services/#sprint", "permanent": true },
-    { "source": "/sprint/", "destination": "/services/#sprint", "permanent": true }
+    {
+      "source": "/sprint",
+      "destination": "/services/#sprint",
+      "permanent": true
+    },
+    {
+      "source": "/sprint/",
+      "destination": "/services/#sprint",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/flipfolio/api/signup",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/flipfolio/api/signup"
+    },
+    {
+      "source": "/flipfolio",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/flipfolio"
+    },
+    {
+      "source": "/flipfolio/",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/flipfolio/"
+    }
   ]
 }
