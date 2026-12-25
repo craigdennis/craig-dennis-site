@@ -13,6 +13,16 @@
       "source": "/sprint/",
       "destination": "/services/#sprint",
       "permanent": true
+    },
+    {
+      "source": "/flipfolio",
+      "destination": "/fliptotals",
+      "permanent": true
+    },
+    {
+      "source": "/flipfolio/",
+      "destination": "/fliptotals",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -27,6 +37,18 @@
     {
       "source": "/flipfolio/",
       "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/flipfolio/"
+    },
+    {
+      "source": "/fliptotals/api/signup",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals/api/signup"
+    },
+    {
+      "source": "/fliptotals",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals"
+    },
+    {
+      "source": "/fliptotals/",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals/"
     }
   ]
 }
