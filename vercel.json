@@ -49,6 +49,18 @@
     {
       "source": "/fliptotals/",
       "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals/"
+    },
+    {
+      "source": "/flipchirp/api/signup",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals/api/signup"
+    },
+    {
+      "source": "/flipchirp",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals"
+    },
+    {
+      "source": "/flipchirp/",
+      "destination": "https://flipfolio-early-access.craigdennis1990.chatgpt.site/fliptotals/"
     }
   ]
 }
